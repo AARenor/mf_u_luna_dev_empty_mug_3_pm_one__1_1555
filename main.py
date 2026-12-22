@@ -6,7 +6,7 @@ TEXT = "I was a coffee mug this morning. Now I’m holding paper clips. It’s 3
 
 
 def output_dir() -> str:
-    return os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
+    return os.environ.get("MAKEFUN_OUTPUT_DIR") or os.environ.get("OUTPUT_DIR") or "/output"
 
 
 def main() -> None:
